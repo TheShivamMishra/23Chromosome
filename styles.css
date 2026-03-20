@@ -1,0 +1,11 @@
+.container {
+    background-color: #F5F5DC; /* Cream/Biege primary color */
+}
+
+.header, .button {
+    color: #8B4513; /* Warm brown secondary color */
+}
+
+.accent {
+    color: #D2691E; /* Complementary warm accent color */
+}
